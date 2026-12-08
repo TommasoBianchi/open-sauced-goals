@@ -1,33 +1,33 @@
 [
   {
     "full_name": "UKGovernmentBEIS/inspect_ai",
-    "stargazers_count": 3416,
-    "open_issues_count": 570,
-    "forks_count": 1016
+    "stargazers_count": 3468,
+    "open_issues_count": 652,
+    "forks_count": 1059
   },
   {
     "full_name": "ai-dynamo/aiperf",
-    "stargazers_count": 933,
-    "open_issues_count": 162,
-    "forks_count": 286
+    "stargazers_count": 943,
+    "open_issues_count": 153,
+    "forks_count": 289
   },
   {
     "full_name": "HazyResearch/ncm",
-    "stargazers_count": 2126,
-    "open_issues_count": 19,
-    "forks_count": 301
+    "stargazers_count": 2137,
+    "open_issues_count": 18,
+    "forks_count": 308
   },
   {
     "full_name": "mudler/LocalAI",
-    "stargazers_count": 50686,
-    "open_issues_count": 120,
-    "forks_count": 4671
+    "stargazers_count": 50751,
+    "open_issues_count": 155,
+    "forks_count": 4678
   },
   {
     "full_name": "karpathy/autoresearch",
-    "stargazers_count": 101058,
-    "open_issues_count": 194,
-    "forks_count": 13831
+    "stargazers_count": 101645,
+    "open_issues_count": 195,
+    "forks_count": 13906
   },
   {
     "full_name": "banda-larga/ctxtual",
@@ -37,51 +37,51 @@
   },
   {
     "full_name": "open-webui/open-terminal",
-    "stargazers_count": 3695,
-    "open_issues_count": 87,
-    "forks_count": 348
+    "stargazers_count": 3712,
+    "open_issues_count": 94,
+    "forks_count": 351
   },
   {
     "full_name": "RightNow-AI/picolm",
     "stargazers_count": 2219,
-    "open_issues_count": 23,
-    "forks_count": 273
+    "open_issues_count": 27,
+    "forks_count": 274
   },
   {
     "full_name": "AlexsJones/llmfit",
-    "stargazers_count": 39596,
-    "open_issues_count": 65,
-    "forks_count": 2575
+    "stargazers_count": 39670,
+    "open_issues_count": 78,
+    "forks_count": 2584
   },
   {
     "full_name": "karpathy/llm-council",
-    "stargazers_count": 27271,
-    "open_issues_count": 149,
-    "forks_count": 4590
+    "stargazers_count": 27389,
+    "open_issues_count": 150,
+    "forks_count": 4597
   },
   {
     "full_name": "toon-format/toon",
-    "stargazers_count": 25687,
+    "stargazers_count": 25699,
     "open_issues_count": 2,
-    "forks_count": 1124
+    "forks_count": 1127
   },
   {
     "full_name": "karpathy/nanochat",
-    "stargazers_count": 61083,
-    "open_issues_count": 143,
-    "forks_count": 8588
+    "stargazers_count": 61191,
+    "open_issues_count": 145,
+    "forks_count": 8599
   },
   {
     "full_name": "charmbracelet/crush",
-    "stargazers_count": 29271,
-    "open_issues_count": 594,
-    "forks_count": 2425
+    "stargazers_count": 29300,
+    "open_issues_count": 600,
+    "forks_count": 2429
   },
   {
     "full_name": "pdm-project/pdm",
-    "stargazers_count": 8765,
-    "open_issues_count": 45,
-    "forks_count": 542
+    "stargazers_count": 8811,
+    "open_issues_count": 46,
+    "forks_count": 548
   },
   {
     "full_name": "mivade/argparse_dataclass",
@@ -93,7 +93,7 @@
     "full_name": "lebrice/SimpleParsing",
     "stargazers_count": 552,
     "open_issues_count": 82,
-    "forks_count": 71
+    "forks_count": 70
   },
   {
     "full_name": "Daveonwave/gym4ReaL",
@@ -121,9 +121,9 @@
   },
   {
     "full_name": "initialcommit-com/git-sim",
-    "stargazers_count": 4707,
+    "stargazers_count": 4710,
     "open_issues_count": 11,
-    "forks_count": 127
+    "forks_count": 128
   },
   {
     "full_name": "svift-org/ChatUI",
@@ -135,7 +135,7 @@
     "full_name": "open-guides/og-aws",
     "stargazers_count": 36457,
     "open_issues_count": 178,
-    "forks_count": 3862
+    "forks_count": 3861
   },
   {
     "full_name": "luksa/kubectl-plugins",
@@ -145,15 +145,15 @@
   },
   {
     "full_name": "Dokploy/dokploy",
-    "stargazers_count": 38888,
-    "open_issues_count": 818,
-    "forks_count": 3222
+    "stargazers_count": 38954,
+    "open_issues_count": 848,
+    "forks_count": 3245
   },
   {
     "full_name": "karpathy/llama2.c",
-    "stargazers_count": 20507,
-    "open_issues_count": 192,
-    "forks_count": 2694
+    "stargazers_count": 20527,
+    "open_issues_count": 193,
+    "forks_count": 2698
   },
   {
     "full_name": "likejazz/llama3.np",
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "Genesis-Embodied-AI/genesis-world",
-    "stargazers_count": 30360,
-    "open_issues_count": 168,
-    "forks_count": 2949
+    "stargazers_count": 30380,
+    "open_issues_count": 169,
+    "forks_count": 2953
   },
   {
     "full_name": "radicalbit/radicalbit-ai-monitoring",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "andrewyng/aisuite",
-    "stargazers_count": 16440,
-    "open_issues_count": 189,
-    "forks_count": 1752
+    "stargazers_count": 16457,
+    "open_issues_count": 190,
+    "forks_count": 1755
   }
 ]
